@@ -1,0 +1,51 @@
+{
+	"folders": [
+		{
+			"name": "edge-react-gui",
+			"path": "../edge-react-gui"
+		},
+		{
+			"name": "edge-currency-accountbased",
+			"path": "../edge-currency-accountbased"
+		},
+		{
+			"name": "edge-core-js",
+			"path": "../edge-core-js"
+		},
+		{
+			"name": "edge-currency-plugins",
+			"path": "../edge-currency-plugins"
+		},
+		{
+			"name": "edge-login-ui-rn",
+			"path": "../edge-login-ui-rn"
+		},
+		{
+			"name": "edge-exchange-plugins",
+			"path": "../edge-exchange-plugins"
+		},
+		{
+			"name": "edge-currency-monero",
+			"path": "../edge-currency-monero"
+		},
+		{
+			"name": "edge-login-server",
+			"path": "../edge-login-server"
+		},
+		{
+			"name": "react-native-zcash",
+			"path": "../react-native-zcash"
+		},
+		{
+			"name": "react-native-zano",
+			"path": "../react-native-zano"
+		},
+		{
+			"name": "edge-conventions",
+			"path": "../edge-conventions"
+		}
+	],
+	"settings": {
+		"workbench.colorTheme": "Monokai Dimmed"
+	}
+}

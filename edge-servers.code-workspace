@@ -1,0 +1,52 @@
+{
+	"folders": [
+		{
+			"name": "edge-autobot-server",
+			"path": "../edge-autobot-server"
+		},
+		{
+			"name": "edge-mcp-server",
+			"path": "../edge-mcp-server"
+		},
+		{
+			"name": "edge-change-server",
+			"path": "../edge-change-server"
+		},
+		{
+			"name": "edge-monitor-server",
+			"path": "../edge-monitor-server"
+		},
+		{
+			"name": "edge-info-server",
+			"path": "../edge-info-server"
+		},
+		{
+			"name": "edge-login-server",
+			"path": "../edge-login-server"
+		},
+		{
+			"name": "edge-rates-server",
+			"path": "../edge-rates-server"
+		},
+		{
+			"name": "edge-raffle-server",
+			"path": "../edge-raffle-server"
+		},
+		{
+			"name": "monero-lws-balancer",
+			"path": "../monero-lws-balancer"
+		},
+		{
+			"name": "edge-template-server",
+			"path": "../edge-template-server"
+		},
+		{
+			"name": "edge-conventions",
+			"path": "../edge-conventions"
+		}
+	],
+	"settings": {
+		"typescript.format.enable": false,
+		"javascript.format.enable": false
+	}
+}
