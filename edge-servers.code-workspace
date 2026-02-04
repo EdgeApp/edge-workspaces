@@ -41,6 +41,18 @@
 			"path": "../edge-template-server"
 		},
 		{
+			"name": "edge-devops",
+			"path": "../edge-devops"
+		},
+		{
+			"name": "edge-reports-server",
+			"path": "../edge-reports-server"
+		},
+		{
+			"name": "blockbook",
+			"path": "../blockbook"
+		},
+		{
 			"name": "edge-conventions",
 			"path": "../edge-conventions"
 		}

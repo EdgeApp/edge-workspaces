@@ -41,6 +41,10 @@
 			"path": "../react-native-zano"
 		},
 		{
+			"name": "edge-cli",
+			"path": "../edge-cli"
+		},
+		{
 			"name": "edge-conventions",
 			"path": "../edge-conventions"
 		}
